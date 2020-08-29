@@ -1,12 +1,15 @@
 ### Software used: [CQtDeployer](https://github.com/QuasarApp/CQtDeployer)
 
 
-- make a release build from Qt Creator
-- install Qt creator from online/ offline installer
-- run this command
-```
-~/CQtDeployer/1.4/cqtdeployer.sh allQmlDependes -bin Steganography -qmake ~/Qt/5.15.0/gcc_64/bin/qmake -qmldir ~/steganography/Steganography/ -targetDir ~/release/
-```
+1. make a release build from Qt Creator
+1. install Qt creator from online/ offline installer
+1. run this command:-
+
+    ```
+    ~/CQtDeployer/1.4/cqtdeployer.sh allQmlDependes -bin Steganography -qmake ~/Qt/5.15.0/gcc_64/bin/qmake -qmldir ~/steganography/Steganography/ -targetDir ~/release/
+    ```
+
+1. that's it. You're done.
 
 > - CQtDeployer was installed in                               : `~/CQtDeployer/1.4/cqtdeployer.sh`
 > - To get QtQuick libs in the release, add                    :  `allQmlDependes`
