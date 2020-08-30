@@ -12,13 +12,12 @@ Using this software collects all the runtime libraries and puts them besides the
     ```
     windeployqt.exe ${REL_FOLDER}/stegano.exe --qmldir "C:\Users\Piyush Aggarwal\Desktop\stegano"
     ```
+    <pre>
+    > - `windeployqt.exe` was installed in                         :  `Qt/(MAJOR_V).(MINOR_V).(PATCH_V)/(compiler)/bin`
+    > - pass the binary's location to `windeployqt.exe`            :  `${REL_FOLDER}/stegano.exe`
+    > - pass qmldir location so it can pick up all the QMLs used   :  `-qmldir "C:\Users\Piyush Aggarwal\Desktop\stegano"`    </pre>
 
 1. that's it. You're done. Now package it however you'd like.
-<pre>
-> - `windeployqt.exe` was installed in                         :  `Qt/(MAJOR_V).(MINOR_V).(PATCH_V)/(compiler)/bin`
-> - pass the binary's location to `windeployqt.exe`            :  `${REL_FOLDER}/stegano.exe`
-> - pass qmldir location so it can pick up all the QMLs used   :  `-qmldir "C:\Users\Piyush Aggarwal\Desktop\stegano"`
-</pre>
 
 ## ALTERNATIVE
  Alternatively just use CQtDeployer for Windows.
