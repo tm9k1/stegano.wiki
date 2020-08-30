@@ -1,0 +1,19 @@
+### Software used: **windeployqt.exe** (comes with Qt - minGW)
+> Alternatively just use CQtDeployer for Windows.
+
+Using this software collects all the runtime libraries and puts them besides the executable built by the project. Then just share the zip or make an installer on top of it. 
+
+1. make a release build from Qt Creator.
+1. copy over `stegano.exe` from release build to a separate folder, say `REL_FOLDER`.
+1. add `Qt/(MAJOR_V).(MINOR_V).(PATCH_V)/(compiler)/bin` to PATH for ease of use if not done already.
+1. run this command:-
+
+    ```
+    windeployqt.exe ${REL_FOLDER}/stegano.exe --qmldir "C:\Users\Piyush Aggarwal\Desktop\stegano"
+    ```
+
+1. that's it. You're done. Now package it however you'd like.
+
+> - `windeployqt.exe` was installed in                         :  `Qt/(MAJOR_V).(MINOR_V).(PATCH_V)/(compiler)/bin`
+> - pass the binary's location to `windeployqt.exe`     :  `${REL_FOLDER}/stegano.exe`
+> - pass qmldir location so it can pick up all the QMLs used   :  `-qmldir "C:\Users\Piyush Aggarwal\Desktop\stegano"`
