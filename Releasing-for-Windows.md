@@ -30,7 +30,7 @@ you can find `cqtdeployer.bat` within the CQtDeployer install directory. CQtDepl
 
 The package is ~150 MB that is ~40 MB more than the release package made by windeployqt.
 
-##3 Advantage
+### Advantage
 
 You can build a installer out of CQtDeployer. That's pretty cool.
 
