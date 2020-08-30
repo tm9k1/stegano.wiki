@@ -1,5 +1,4 @@
 ### Software used: **windeployqt.exe** (comes with Qt - minGW)
-> Alternatively just use CQtDeployer for Windows.
 
 Using this software collects all the runtime libraries and puts them besides the executable built by the project. Then just share the zip or make an installer on top of it. 
 
@@ -18,3 +17,21 @@ Using this software collects all the runtime libraries and puts them besides the
 > - pass the binary's location to `windeployqt.exe`            :  `${REL_FOLDER}/stegano.exe`
 > - pass qmldir location so it can pick up all the QMLs used   :  `-qmldir "C:\Users\Piyush Aggarwal\Desktop\stegano"`
 </pre>
+
+## ALTERNATIVE
+ Alternatively just use CQtDeployer for Windows.
+
+```
+.\cqtdeployer.bat allQmlDependes -bin "C:\Users\Piyush Aggarwal\Desktop\build-stegano-Desktop_Qt_5_15_0_MinGW_64_bit-Release\stegano.exe" -qmake C:\Qt\5.15.0\mingw81_64\bin\qmake.exe -qmldir "C:\Users\Piyush Aggarwal\Desktop\stegano" -targetDir "C:\Users\Piyush Aggarwal\Desktop\stegano-win10_x64\"
+```
+you can find `cqtdeployer.bat` within the CQtDeployer install directory. CQtDeployer adds a variable to env, you can use that instead of adding the address to path. Adding to path allows you to simply call `cqtdeployer`.
+
+### Trade-off
+
+The package is ~150 MB that is ~40 MB more than the release package made by windeployqt.
+
+##3 Advantage
+
+You can build a installer out of CQtDeployer. That's pretty cool.
+
+
