@@ -24,6 +24,8 @@ Using this software collects all the runtime libraries and puts them besides the
 ```
 .\cqtdeployer.bat allQmlDependes -bin "C:\Users\Piyush Aggarwal\Desktop\build-stegano-Desktop_Qt_5_15_0_MinGW_64_bit-Release\stegano.exe" -qmake C:\Qt\5.15.0\mingw81_64\bin\qmake.exe -qmldir "C:\Users\Piyush Aggarwal\Desktop\stegano" -targetDir "C:\Users\Piyush Aggarwal\Desktop\stegano-win10_x64\"
 ```
+> Here I cloned the repo at my desktop, let QtCreator build in a folder besides source and made a directory myself `stegano-win10_x64` and passed that to cqtdeployer. I did not add `cqtdeployer.bat`'s location to my PATH var and just called it from within its location.
+
 you can find `cqtdeployer.bat` within the CQtDeployer install directory. CQtDeployer adds a variable to env, you can use that instead of adding the address to path. Adding to path allows you to simply call `cqtdeployer`.
 
 ### Trade-off
