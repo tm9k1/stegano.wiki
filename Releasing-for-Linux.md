@@ -1,8 +1,7 @@
 ### Software used: [CQtDeployer](https://github.com/QuasarApp/CQtDeployer)
 
-
-1. make a release build from Qt Creator
 1. install Qt creator from online/ offline installer
+1. make a release build from Qt Creator
 1. run this command:-
 
     ```
