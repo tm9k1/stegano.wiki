@@ -3,10 +3,11 @@
 1. install Qt creator from online/ offline installer
 1. load the project
 1. make a release build from Qt Creator
+1. install CQtDeployer
 1. run this command:-
 
     ```
-    ~/CQtDeployer/1.4/cqtdeployer.sh allQmlDependes -bin stegano -qmake ~/Qt/5.15.0/gcc_64/bin/qmake -qmldir ~/steganography/Steganography/ -targetDir ~/release/
+    cqtdeployer -bin ~/build-stegano-Desktop-Release/stegano -qmlDir ~/stegano -targetDir ~/release -recursiveDepth 3
     ```
     
     <pre>
